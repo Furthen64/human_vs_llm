@@ -1,0 +1,10 @@
+{"seq":0,"ms":0,"side":"race","type":"start","version":1,"prompt":"A counter starts at zero and increases by two after each click. What should the display show after three clicks? Explain briefly.","challenge_id":"counter","mode":"open","settings":{"synthetic":true}}
+{"seq":1,"ms":0,"side":"human","type":"reveal"}
+{"seq":2,"ms":2,"side":"model","type":"dispatch"}
+{"seq":3,"ms":1000,"side":"model","type":"chunk","text":"6"}
+{"seq":4,"ms":1720,"side":"model","type":"chunk","text":" because 3 × 2 = 6."}
+{"seq":5,"ms":1800,"side":"model","type":"finish","status":"complete"}
+{"seq":6,"ms":2400,"side":"human","type":"edit","text":"7"}
+{"seq":7,"ms":3000,"side":"human","type":"edit","text":"6"}
+{"seq":8,"ms":4800,"side":"human","type":"edit","text":"6. Three pairs."}
+{"seq":9,"ms":5000,"side":"human","type":"finish","status":"submitted"}

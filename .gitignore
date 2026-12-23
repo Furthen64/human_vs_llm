@@ -1,0 +1,7 @@
+# Local experiments can include deleted text and private prompts.
+/runs/
+/recordings/
+/exports/
+.env
+.env.*
+!.env.example

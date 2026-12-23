@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "challenges": [
+    {
+      "id": "counter",
+      "prompt": "A counter starts at zero and increases by two after each click. What should the display show after three clicks? Explain briefly.",
+      "rubric": [
+        "Answers 6",
+        "Accounts for three clicks",
+        "Explains the two-unit increment or equivalent grouping"
+      ]
+    },
+    {
+      "id": "retries",
+      "prompt": "A client sends one request immediately and retries up to three times, waiting two seconds before each retry. Every attempt fails instantly. How many requests are sent, and when is the last one sent? Explain.",
+      "rubric": [
+        "Counts four requests",
+        "Places the last request at six seconds",
+        "Distinguishes the initial attempt from retries"
+      ]
+    },
+    {
+      "id": "cache",
+      "prompt": "A dashboard caches results for 60 seconds. Two users request the same report with different filters. The second sees the first user's results. The cache key contains only the report name. Explain the likely cause, propose a fix and describe one test.",
+      "rubric": [
+        "Identifies a cache key collision",
+        "Includes filters and user or appropriate access scope in the key",
+        "Tests two distinct requests within the cache lifetime and checks isolation"
+      ]
+    }
+  ]
+}
